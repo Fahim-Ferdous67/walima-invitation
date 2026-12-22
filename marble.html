@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tahmeed &amp; Fabiha · Walima invitation</title>
+<meta name="claude:search" content="An animated Walima invitation website on white marble with navy and silver watercolor roses framing a soft grey text panel. Guests tap to open the card, watch the flowers bloom and the text appear, then scroll to the families, a Quran verse, a countdown, the venue with a map link, and a closing dua. Similar to an e-invite or online wedding card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#cfd4d9;--navy:#f4f6f8;--navy2:#fbfcfd;--ink:#2b3d58;--rose:#2f4568;--soft:#5d6e85;--pale:#7d8fa6;--line:#9aa9bb88;--sans:"Cormorant Garamond",Georgia,serif;--serif:"Cormorant Garamond",Georgia,serif;--head:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(120% 50% at 50% 0%,#e6e9ec,transparent 70%),#d3d8dd;color:var(--ink);font:18px/1.55 var(--serif);overflow-x:clip}
+body.locked{overflow:hidden;height:100vh}
+h1,h2,h3{font-weight:400;margin:0}
+.caps{font-family:var(--sans);font-weight:600;text-transform:uppercase;letter-spacing:.16em}
+.opener{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+.spr{width:100%;display:block;overflow:visible;animation:sway 8s ease-in-out infinite alternate}
+@keyframes sway{from{rotate:-.8deg}to{rotate:.8deg}}
+.js .spr .it{transform-box:fill-box;transform-origin:center;transform:scale(0) rotate(-40deg);opacity:0;transition:transform 1.5s cubic-bezier(.2,.9,.25,1.15) calc(var(--d) + var(--sd,0s)),opacity .9s ease calc(var(--d) + var(--sd,0s))}
+.js .spr .lv{transform-origin:50% 100%}
+.js .bloom .spr .it{transform:none;opacity:1}
+.marble{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>document.documentElement.className+=" js"</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+  <filter id="wc" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="3" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feGaussianBlur in="d" stdDeviation=".35"/>
+  </filter>
+  <filter id="mb" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".008 .016" numOctaves="4" seed="11"/>
+    <feColorMatrix values="0 0 0 0 .72  0 0 0 0 .76  0 0 0 0 .81  0 0 0 -1.6 1.05"/>
+  </filter>
+  <filter id="vb"><feGaussianBlur stdDeviation=".6"/></filter>
+  <radialGradient id="dk" cx=".5" cy="1" r="1.1"><stop offset="0" stop-color="#16243d"/><stop offset=".5" stop-color="#2f4568"/><stop offset="1" stop-color="#6d84a3"/></radialGradient>
+  <radialGradient id="dk2" cx=".5" cy="1" r="1.1"><stop offset="0" stop-color="#1c2c48"/><stop offset=".6" stop-color="#3f5878"/><stop offset="1" stop-color="#8aa0bb"/></radialGradient>
+  <radialGradient id="lt" cx=".5" cy="1" r="1.1"><stop offset="0" stop-color="#7d8fa6"/><stop offset=".5" stop-color="#b9c5d3"/><stop offset="1" stop-color="#f1f4f7"/></radialGradient>
+  <radialGradient id="lt2" cx=".5" cy="1" r="1.1"><stop offset="0" stop-color="#93a4b8"/><stop offset=".6" stop-color="#d3dbe4"/><stop offset="1" stop-color="#fbfcfd"/></radialGradient>
+  <linearGradient id="lfg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1f3050"/><stop offset=".55" stop-color="#3f5878"/><stop offset="1" stop-color="#7f93ad"/></linearGradient>
+  <linearGradient id="lbg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6f5c50"/><stop offset=".6" stop-color="#9c8676"/><stop offset="1" stop-color="#cbb8a8"/></linearGradient>
+  <path id="rp" d="M0 0C-14-3-19-22-11-32C-5-37 5-37 11-32C19-22 14-3 0 0Z"/>
+  <path id="cp" d="M-9 -4C-12-12-6-20 0-20C6-20 12-12 9-4C5-8-5-8-9-4Z"/>
+  <g id="rd"><g fill="url(#dk)"><use href="#rp" transform="rotate(0.0) scale(1)"/><use href="#rp" transform="rotate(51.4) scale(1)"/><use href="#rp" transform="rotate(102.9) scale(1)"/><use href="#rp" transform="rotate(154.3) scale(1)"/><use href="#rp" transform="rotate(205.7) scale(1)"/><use href="#rp" transform="rotate(257.1) scale(1)"/><use href="#rp" transform="rotate(308.6) scale(1)"/></g><g fill="url(#dk2)"><use href="#rp" transform="rotate(25.0) scale(0.72)"/><use href="#rp" transform="rotate(85.0) scale(0.72)"/><use href="#rp" transform="rotate(145.0) scale(0.72)"/><use href="#rp" transform="rotate(205.0) scale(0.72)"/><use href="#rp" transform="rotate(265.0) scale(0.72)"/><use href="#rp" transform="rotate(325.0) scale(0.72)"/></g><g fill="url(#dk)"><use href="#rp" transform="rotate(8.0) scale(0.48)"/><use href="#rp" transform="rotate(80.0) scale(0.48)"/><use href="#rp" transform="rotate(152.0) scale(0.48)"/><use href="#rp" transform="rotate(224.0) scale(0.48)"/><use href="#rp" transform="rotate(296.0) scale(0.48)"/></g><g fill="url(#dk2)" opacity=".9"><use href="#cp" transform="scale(.9)"/><use href="#cp" transform="rotate(140) scale(.7)"/><use href="#cp" transform="rotate(260) scale(.5)"/></g><path d="M-4 -1A5 5 0 1 1 3 3" stroke="#101b30" stroke-width="1.3" fill="none"/></g>
+  <g id="rl"><g fill="url(#lt)"><use href="#rp" transform="rotate(0.0) scale(1)"/><use href="#rp" transform="rotate(51.4) scale(1)"/><use href="#rp" transform="rotate(102.9) scale(1)"/><use href="#rp" transform="rotate(154.3) scale(1)"/><use href="#rp" transform="rotate(205.7) scale(1)"/><use href="#rp" transform="rotate(257.1) scale(1)"/><use href="#rp" transform="rotate(308.6) scale(1)"/></g><g fill="url(#lt2)"><use href="#rp" transform="rotate(25.0) scale(0.72)"/><use href="#rp" transform="rotate(85.0) scale(0.72)"/><use href="#rp" transform="rotate(145.0) scale(0.72)"/><use href="#rp" transform="rotate(205.0) scale(0.72)"/><use href="#rp" transform="rotate(265.0) scale(0.72)"/><use href="#rp" transform="rotate(325.0) scale(0.72)"/></g><g fill="url(#lt)"><use href="#rp" transform="rotate(8.0) scale(0.48)"/><use href="#rp" transform="rotate(80.0) scale(0.48)"/><use href="#rp" transform="rotate(152.0) scale(0.48)"/><use href="#rp" transform="rotate(224.0) scale(0.48)"/><use href="#rp" transform="rotate(296.0) scale(0.48)"/></g><g fill="url(#lt2)"><use href="#cp" transform="scale(.9)"/><use href="#cp" transform="rotate(140) scale(.7)"/><use href="#cp" transform="rotate(260) scale(.5)"/></g><path d="M-4 -1A5 5 0 1 1 3 3" stroke="#7d8fa6" stroke-width="1.2" fill="none"/></g>
+  <g id="bd"><path d="M0 0L0 18" stroke="#3f5878" stroke-width="1.4"/><path d="M0 0C-7-5-7-15 0-21C7-15 7-5 0 0Z" fill="url(#lt)"/><path d="M0 2C-6-2-7-8-5-12M0 2C6-2 7-8 5-12" stroke="#2f4568" stroke-width="1.6" fill="none"/></g>
+  <g id="lf"><path d="M0 0C12-16 13-46 0-66C-13-46-12-16 0 0Z" fill="url(#lfg)"/><path d="M0 0L0-60" stroke="#c9d3df" stroke-width=".7" opacity=".45"/></g>
+  <g id="lb"><path d="M0 0C10-14 11-40 0-56C-11-40-10-14 0 0Z" fill="url(#lbg)"/><path d="M0 0L0-50" stroke="#efe4da" stroke-width=".6" opacity=".5"/></g>
+  <path id="sl" d="M0 0C6-6 7-14 0-21C-7-14-6-6 0 0Z" fill="url(#lfg)"/>
+  <g id="sp"><path d="M0 0C2-22 1-48-2-76" stroke="#2f4568" stroke-width="1.3" fill="none"/><use href="#sl" transform="translate(0 -12.2) rotate(-55) scale(0.93)"/><use href="#sl" transform="translate(0 -12.2) rotate(55) scale(0.93)"/><use href="#sl" transform="translate(0 -25.8) rotate(-55) scale(0.85)"/><use href="#sl" transform="translate(0 -25.8) rotate(55) scale(0.85)"/><use href="#sl" transform="translate(0 -39.5) rotate(-55) scale(0.77)"/><use href="#sl" transform="translate(0 -39.5) rotate(55) scale(0.77)"/><use href="#sl" transform="translate(0 -53.2) rotate(-55) scale(0.69)"/><use href="#sl" transform="translate(0 -53.2) rotate(55) scale(0.69)"/><use href="#sl" transform="translate(-2 -76) scale(.55)"/></g>
+  <g id="bs"><path d="M0 0L-6-26M0 0L5-30M0 0L13-18" stroke="#5d6e85" stroke-width="1"/><g fill="#8fa1b7"><ellipse cx="-6" cy="-29" rx="3" ry="4"/><ellipse cx="5" cy="-33" rx="3" ry="4"/><ellipse cx="13" cy="-21" rx="2.6" ry="3.5"/></g></g>
+</defs>
+</svg>
+
+<input type="checkbox" id="opener" class="opener" tabindex="-1" aria-hidden="true">
+
+<!-- OPENING SCREEN -->
+<style>
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;align-content:center;gap:24px;padding:24px;background:linear-gradient(160deg,#e3e7ea,#b9c0c7);transition:opacity 1.2s ease 1s,visibility 0s 2.2s}
+#intro.gone,#opener:checked~#intro{opacity:0;visibility:hidden}
+.c1{position:relative;width:min(76vw,330px,50vh);aspect-ratio:330/470;box-shadow:0 30px 60px -24px #2b3d5866,0 2px 6px #2b3d581f;container-type:inline-size;overflow:hidden;cursor:pointer;animation:rise 1.4s cubic-bezier(.2,.8,.2,1) both;transition:transform 1.6s cubic-bezier(.6,-.1,.3,1),opacity 1.2s ease .5s}
+@keyframes rise{from{transform:translateY(40px) scale(.96);opacity:0}}
+#intro.gone .c1,#opener:checked~#intro .c1{transform:translateY(-30px) scale(1.25);opacity:0}
+.k1,.k2,.k3,.k4{position:absolute}
+.k1{left:-6%;top:-5%;width:62%}
+.k2{right:-6%;bottom:-5%;width:62%;transform:rotate(180deg)}
+.c1 .ct{position:absolute;left:12%;right:12%;top:30%;bottom:28%;display:grid;align-content:center;justify-items:center;text-align:center;gap:2cqw}
+.c1 small{font-size:max(9.5px,2.9cqw);color:var(--soft)}
+.mono{font-family:var(--head);font-style:italic;font-weight:600;font-size:15cqw;line-height:1;display:grid;justify-items:center;color:var(--rose)}
+.mono i{font-weight:500;font-size:6.5cqw;color:var(--pale);display:flex;align-items:center;gap:2.5cqw;margin:.5cqw 0}
+.mono i::before,.mono i::after{content:"";width:8cqw;height:1px;background:linear-gradient(90deg,transparent,var(--pale))}
+.mono i::after{transform:scaleX(-1)}
+.mono span:first-child{transform:translateX(-2cqw)}.mono span:last-child{transform:translateX(2cqw)}
+.c1 .nm{font-size:max(9.5px,2.8cqw);line-height:1.6;color:var(--ink)}
+.tap{display:inline-flex;align-items:center;min-height:48px;padding:12px 30px;border-radius:999px;border:1px solid var(--rose);background:#ffffffcc;color:var(--rose);font:600 16px var(--serif);letter-spacing:.18em;text-transform:uppercase;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;animation:pulse 2.6s ease-in-out infinite 1.6s,rise 1s 1s both;transition:background .3s}
+.tap:hover{background:#fff}
+.tap:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
+@keyframes pulse{50%{box-shadow:0 0 0 12px #2f456800,0 0 30px #ffffffaa}}
+#intro p{margin:0;color:var(--ink);font-style:italic;font-size:20px;animation:rise 1s 1.3s both}
+</style>
+<div id="intro">
+  <div class="c1" id="c1">
+    <svg class="marble" viewBox="0 0 400 560" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="560" fill="#f7f8fa"/><rect width="400" height="560" filter="url(#mb)" opacity=".75"/><g fill="none" stroke-linecap="round"><path d="M-10 120C80 150 120 90 190 140S310 230 410 190" stroke="#ffffff" stroke-width="1.6" opacity=".8" filter="url(#vb)"/><path d="M-10 124C80 154 120 94 190 144S310 234 410 194" stroke="#b7c0ca" stroke-width=".7"/><path d="M60 -10C90 80 40 160 120 240S170 400 110 570" stroke="#fff" stroke-width="1.4" opacity=".8" filter="url(#vb)"/><path d="M64 -10C94 80 44 160 124 240S174 400 114 570" stroke="#c3cbd4" stroke-width=".6"/><path d="M410 330C320 350 300 420 230 430S120 500 60 570" stroke="#fff" stroke-width="1.5" opacity=".8" filter="url(#vb)"/><path d="M410 334C320 354 300 424 230 434S120 504 60 574" stroke="#b7c0ca" stroke-width=".6"/><path d="M250 -10C230 60 300 110 280 190" stroke="#d0d6dd" stroke-width=".6"/></g></svg>
+    <div class="k1"><svg viewBox="0 0 320 320" class="spr" aria-hidden="true"><g filter="url(#wc)"><g transform="translate(190 70) rotate(70) scale(1.3)"><g class="it lv" style="--d:0.00s"><use href="#lf"/></g></g><g transform="translate(230 40) rotate(85) scale(1.1)"><g class="it lv" style="--d:0.08s"><use href="#lf"/></g></g><g transform="translate(75 200) rotate(175) scale(1.3)"><g class="it lv" style="--d:0.16s"><use href="#lf"/></g></g><g transform="translate(40 235) rotate(195) scale(1.1)"><g class="it lv" style="--d:0.24s"><use href="#lf"/></g></g><g transform="translate(150 120) rotate(130) scale(1.0)"><g class="it lv" style="--d:0.32s"><use href="#lb"/></g></g><g transform="translate(120 150) rotate(150) scale(0.9)"><g class="it lv" style="--d:0.40s"><use href="#lb"/></g></g><g transform="translate(250 95) rotate(105) scale(1.3)"><g class="it lv" style="--d:0.48s"><use href="#sp"/></g></g><g transform="translate(95 250) rotate(165) scale(1.3)"><g class="it lv" style="--d:0.56s"><use href="#sp"/></g></g><g transform="translate(160 150) rotate(140) scale(1.0)"><g class="it lv" style="--d:0.64s"><use href="#lf"/></g></g><g transform="translate(265 25) rotate(75) scale(0.9)"><g class="it lv" style="--d:0.72s"><use href="#lf"/></g></g><g transform="translate(25 265) rotate(200) scale(0.9)"><g class="it lv" style="--d:0.80s"><use href="#lf"/></g></g><g transform="translate(200 130) rotate(125) scale(1.2)"><g class="it lv" style="--d:0.88s"><use href="#bs"/></g></g><g transform="translate(130 205) rotate(150) scale(1.2)"><g class="it lv" style="--d:0.96s"><use href="#bs"/></g></g><g transform="translate(215 95) rotate(110) scale(1.0)"><g class="it lv" style="--d:1.04s"><use href="#bd"/></g></g><g transform="translate(100 205) rotate(165) scale(1.0)"><g class="it lv" style="--d:1.12s"><use href="#bd"/></g></g><g transform="translate(255 60) rotate(95) scale(0.8)"><g class="it lv" style="--d:1.20s"><use href="#bd"/></g></g><g transform="translate(165 55) rotate(10) scale(1.25)"><g class="it" style="--d:1.28s"><use href="#rl"/></g></g><g transform="translate(55 160) rotate(-15) scale(1.2)"><g class="it" style="--d:1.36s"><use href="#rl"/></g></g><g transform="translate(150 145) rotate(20) scale(0.85)"><g class="it" style="--d:1.44s"><use href="#rd"/></g></g><g transform="translate(80 75) rotate(0) scale(1.7)"><g class="it" style="--d:1.52s"><use href="#rd"/></g></g></g></svg></div><div class="k2"><svg viewBox="0 0 320 320" class="spr" aria-hidden="true"><g filter="url(#wc)"><g transform="translate(190 70) rotate(70) scale(1.3)"><g class="it lv" style="--d:0.00s"><use href="#lf"/></g></g><g transform="translate(230 40) rotate(85) scale(1.1)"><g class="it lv" style="--d:0.08s"><use href="#lf"/></g></g><g transform="translate(75 200) rotate(175) scale(1.3)"><g class="it lv" style="--d:0.16s"><use href="#lf"/></g></g><g transform="translate(40 235) rotate(195) scale(1.1)"><g class="it lv" style="--d:0.24s"><use href="#lf"/></g></g><g transform="translate(150 120) rotate(130) scale(1.0)"><g class="it lv" style="--d:0.32s"><use href="#lb"/></g></g><g transform="translate(120 150) rotate(150) scale(0.9)"><g class="it lv" style="--d:0.40s"><use href="#lb"/></g></g><g transform="translate(250 95) rotate(105) scale(1.3)"><g class="it lv" style="--d:0.48s"><use href="#sp"/></g></g><g transform="translate(95 250) rotate(165) scale(1.3)"><g class="it lv" style="--d:0.56s"><use href="#sp"/></g></g><g transform="translate(160 150) rotate(140) scale(1.0)"><g class="it lv" style="--d:0.64s"><use href="#lf"/></g></g><g transform="translate(265 25) rotate(75) scale(0.9)"><g class="it lv" style="--d:0.72s"><use href="#lf"/></g></g><g transform="translate(25 265) rotate(200) scale(0.9)"><g class="it lv" style="--d:0.80s"><use href="#lf"/></g></g><g transform="translate(200 130) rotate(125) scale(1.2)"><g class="it lv" style="--d:0.88s"><use href="#bs"/></g></g><g transform="translate(130 205) rotate(150) scale(1.2)"><g class="it lv" style="--d:0.96s"><use href="#bs"/></g></g><g transform="translate(215 95) rotate(110) scale(1.0)"><g class="it lv" style="--d:1.04s"><use href="#bd"/></g></g><g transform="translate(100 205) rotate(165) scale(1.0)"><g class="it lv" style="--d:1.12s"><use href="#bd"/></g></g><g transform="translate(255 60) rotate(95) scale(0.8)"><g class="it lv" style="--d:1.20s"><use href="#bd"/></g></g><g transform="translate(165 55) rotate(10) scale(1.25)"><g class="it" style="--d:1.28s"><use href="#rl"/></g></g><g transform="translate(55 160) rotate(-15) scale(1.2)"><g class="it" style="--d:1.36s"><use href="#rl"/></g></g><g transform="translate(150 145) rotate(20) scale(0.85)"><g class="it" style="--d:1.44s"><use href="#rd"/></g></g><g transform="translate(80 75) rotate(0) scale(1.7)"><g class="it" style="--d:1.52s"><use href="#rd"/></g></g></g></svg></div>
+    <div class="ct">
+      <small class="caps">The walima of</small>
+      <div class="mono"><span>T</span><i>&amp;</i><span>F</span></div>
+      <div class="nm caps">Dr. Tahmeed<br>&amp; Dr. Fabiha</div>
+      <small class="caps">15 · 01 · 2027</small>
+    </div>
+  </div>
+  <p>You are warmly invited</p>
+  <label class="tap" id="open" for="opener" role="button" tabindex="0">Open invitation</label>
+</div>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<!-- MAIN CARD -->
+<style>
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;padding:44px 16px 36px}
+.stage{perspective:1400px;display:grid;justify-items:center;gap:16px}
+.c2{position:relative;width:min(90vw,480px,calc((100svh - 110px)*.7));aspect-ratio:480/690;box-shadow:0 40px 80px -30px #2b3d5880,0 3px 10px #2b3d5826;container-type:inline-size;overflow:hidden;transition:transform .5s ease-out}
+.js .c2{opacity:0}
+.go .c2{opacity:1;animation:enter 1.6s cubic-bezier(.2,.8,.2,1) .9s backwards}
+@keyframes enter{from{opacity:0;transform:translateY(60px) rotateX(14deg) scale(.92)}}
+.c2::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 38%,#ffffff99 50%,transparent 62%);transform:translateX(-120%);pointer-events:none;z-index:5}
+.go .c2::after{animation:sheen 8s ease-in-out 5s infinite}
+@keyframes sheen{0%{transform:translateX(-120%)}25%,100%{transform:translateX(120%)}}
+.c2 .k1{left:-7%;top:-6%;width:60%;--sd:1.2s}
+.c2 .k3{right:-8%;top:8%;width:42%;transform:scaleX(-1) rotate(30deg);--sd:1.5s}
+.c2 .k4{left:-8%;bottom:4%;width:42%;transform:scaleY(-1) rotate(-20deg);--sd:1.8s}
+.c2 .k2{right:-7%;bottom:-6%;width:60%;transform:rotate(180deg);--sd:1.6s}
+.panel2{position:absolute;left:17%;right:17%;top:19%;bottom:17%;z-index:2;background:linear-gradient(180deg,#e9edf1f2,#dde3e9f2);box-shadow:0 10px 30px -12px #2b3d5855;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.3cqw;padding:5cqw 4cqw}
+.panel2::before{content:"";position:absolute;inset:1.6cqw;border:1px solid #ffffffcc;pointer-events:none}
+.js .panel2{opacity:0;transform:scale(.94);transition:opacity 1.2s ease 2.2s,transform 1.4s cubic-bezier(.2,.8,.2,1) 2.2s}
+.go .panel2{opacity:1;transform:none}
+.js .panel2>*{opacity:0;transform:translateY(10px);transition:opacity 1.2s ease var(--d),transform 1.2s cubic-bezier(.2,.8,.2,1) var(--d)}
+.go .panel2>*{opacity:1;transform:none}
+.panel2 .k{font-size:max(10px,2.2cqw);letter-spacing:.14em;color:var(--ink);line-height:1.5}
+.names{font-family:var(--head);font-style:italic;font-weight:500;color:var(--rose);font-size:max(22px,5.4cqw);line-height:1.12;margin:1cqw 0;text-wrap:balance}
+.names span{display:block}
+.names i{display:block;font:600 max(10px,2.3cqw)/1 var(--serif);letter-spacing:.2em;margin:1.4cqw 0;color:var(--ink)}
+.panel2 .it2{font-style:italic;font-size:max(13px,2.8cqw);color:var(--soft);line-height:1.35}
+.panel2 .rule{width:46%;height:1px;background:linear-gradient(90deg,transparent,var(--pale),transparent);margin:.6cqw 0}
+.panel2 .b{font:600 max(13px,3.2cqw)/1.25 var(--serif);letter-spacing:.1em;color:var(--ink);text-transform:uppercase}
+.panel2 .b small{display:block;font-size:.72em;letter-spacing:.2em;color:var(--soft)}
+.panel2 .v{font-size:max(12.5px,2.7cqw);color:var(--ink);line-height:1.35}
+.cue{color:var(--rose);opacity:0;font:600 14px var(--serif);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;display:grid;justify-items:center;gap:4px;transition:opacity 1s 5.5s}
+.go .cue,html:not(.js) .cue{opacity:.85}
+.cue::after{content:"";width:1px;height:34px;background:linear-gradient(var(--rose),transparent);animation:drip 2s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:600px){
+.hero{padding:26px 12px 30px}
+.c2{width:min(94vw,480px);aspect-ratio:480/800}
+.panel2{left:11%;right:11%;top:17%;bottom:15%;gap:5px}
+}
+@media(max-height:560px) and (orientation:landscape){.c2{width:min(80vw,420px);aspect-ratio:480/690}}
+</style>
+<section class="hero" id="top">
+  <div class="stage">
+    <article class="c2" id="c2" aria-label="Walima invitation card">
+      <svg class="marble" viewBox="0 0 400 560" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="560" fill="#f7f8fa"/><rect width="400" height="560" filter="url(#mb)" opacity=".75"/><g fill="none" stroke-linecap="round"><path d="M-10 120C80 150 120 90 190 140S310 230 410 190" stroke="#ffffff" stroke-width="1.6" opacity=".8" filter="url(#vb)"/><path d="M-10 124C80 154 120 94 190 144S310 234 410 194" stroke="#b7c0ca" stroke-width=".7"/><path d="M60 -10C90 80 40 160 120 240S170 400 110 570" stroke="#fff" stroke-width="1.4" opacity=".8" filter="url(#vb)"/><path d="M64 -10C94 80 44 160 124 240S174 400 114 570" stroke="#c3cbd4" stroke-width=".6"/><path d="M410 330C320 350 300 420 230 430S120 500 60 570" stroke="#fff" stroke-width="1.5" opacity=".8" filter="url(#vb)"/><path d="M410 334C320 354 300 424 230 434S120 504 60 574" stroke="#b7c0ca" stroke-width=".6"/><path d="M250 -10C230 60 300 110 280 190" stroke="#d0d6dd" stroke-width=".6"/></g></svg>
+      <div class="k1 k"><svg viewBox="0 0 320 320" class="spr" aria-hidden="true"><g filter="url(#wc)"><g transform="translate(190 70) rotate(70) scale(1.3)"><g class="it lv" style="--d:0.00s"><use href="#lf"/></g></g><g transform="translate(230 40) rotate(85) scale(1.1)"><g class="it lv" style="--d:0.08s"><use href="#lf"/></g></g><g transform="translate(75 200) rotate(175) scale(1.3)"><g class="it lv" style="--d:0.16s"><use href="#lf"/></g></g><g transform="translate(40 235) rotate(195) scale(1.1)"><g class="it lv" style="--d:0.24s"><use href="#lf"/></g></g><g transform="translate(150 120) rotate(130) scale(1.0)"><g class="it lv" style="--d:0.32s"><use href="#lb"/></g></g><g transform="translate(120 150) rotate(150) scale(0.9)"><g class="it lv" style="--d:0.40s"><use href="#lb"/></g></g><g transform="translate(250 95) rotate(105) scale(1.3)"><g class="it lv" style="--d:0.48s"><use href="#sp"/></g></g><g transform="translate(95 250) rotate(165) scale(1.3)"><g class="it lv" style="--d:0.56s"><use href="#sp"/></g></g><g transform="translate(160 150) rotate(140) scale(1.0)"><g class="it lv" style="--d:0.64s"><use href="#lf"/></g></g><g transform="translate(265 25) rotate(75) scale(0.9)"><g class="it lv" style="--d:0.72s"><use href="#lf"/></g></g><g transform="translate(25 265) rotate(200) scale(0.9)"><g class="it lv" style="--d:0.80s"><use href="#lf"/></g></g><g transform="translate(200 130) rotate(125) scale(1.2)"><g class="it lv" style="--d:0.88s"><use href="#bs"/></g></g><g transform="translate(130 205) rotate(150) scale(1.2)"><g class="it lv" style="--d:0.96s"><use href="#bs"/></g></g><g transform="translate(215 95) rotate(110) scale(1.0)"><g class="it lv" style="--d:1.04s"><use href="#bd"/></g></g><g transform="translate(100 205) rotate(165) scale(1.0)"><g class="it lv" style="--d:1.12s"><use href="#bd"/></g></g><g transform="translate(255 60) rotate(95) scale(0.8)"><g class="it lv" style="--d:1.20s"><use href="#bd"/></g></g><g transform="translate(165 55) rotate(10) scale(1.25)"><g class="it" style="--d:1.28s"><use href="#rl"/></g></g><g transform="translate(55 160) rotate(-15) scale(1.2)"><g class="it" style="--d:1.36s"><use href="#rl"/></g></g><g transform="translate(150 145) rotate(20) scale(0.85)"><g class="it" style="--d:1.44s"><use href="#rd"/></g></g><g transform="translate(80 75) rotate(0) scale(1.7)"><g class="it" style="--d:1.52s"><use href="#rd"/></g></g></g></svg></div><div class="k3 k"><svg viewBox="0 0 320 320" class="spr" aria-hidden="true"><g filter="url(#wc)"><g transform="translate(190 70) rotate(70) scale(1.3)"><g class="it lv" style="--d:0.00s"><use href="#lf"/></g></g><g transform="translate(230 40) rotate(85) scale(1.1)"><g class="it lv" style="--d:0.08s"><use href="#lf"/></g></g><g transform="translate(75 200) rotate(175) scale(1.3)"><g class="it lv" style="--d:0.16s"><use href="#lf"/></g></g><g transform="translate(40 235) rotate(195) scale(1.1)"><g class="it lv" style="--d:0.24s"><use href="#lf"/></g></g><g transform="translate(150 120) rotate(130) scale(1.0)"><g class="it lv" style="--d:0.32s"><use href="#lb"/></g></g><g transform="translate(120 150) rotate(150) scale(0.9)"><g class="it lv" style="--d:0.40s"><use href="#lb"/></g></g><g transform="translate(250 95) rotate(105) scale(1.3)"><g class="it lv" style="--d:0.48s"><use href="#sp"/></g></g><g transform="translate(95 250) rotate(165) scale(1.3)"><g class="it lv" style="--d:0.56s"><use href="#sp"/></g></g><g transform="translate(160 150) rotate(140) scale(1.0)"><g class="it lv" style="--d:0.64s"><use href="#lf"/></g></g><g transform="translate(265 25) rotate(75) scale(0.9)"><g class="it lv" style="--d:0.72s"><use href="#lf"/></g></g><g transform="translate(25 265) rotate(200) scale(0.9)"><g class="it lv" style="--d:0.80s"><use href="#lf"/></g></g><g transform="translate(200 130) rotate(125) scale(1.2)"><g class="it lv" style="--d:0.88s"><use href="#bs"/></g></g><g transform="translate(130 205) rotate(150) scale(1.2)"><g class="it lv" style="--d:0.96s"><use href="#bs"/></g></g><g transform="translate(215 95) rotate(110) scale(1.0)"><g class="it lv" style="--d:1.04s"><use href="#bd"/></g></g><g transform="translate(100 205) rotate(165) scale(1.0)"><g class="it lv" style="--d:1.12s"><use href="#bd"/></g></g><g transform="translate(255 60) rotate(95) scale(0.8)"><g class="it lv" style="--d:1.20s"><use href="#bd"/></g></g><g transform="translate(165 55) rotate(10) scale(1.25)"><g class="it" style="--d:1.28s"><use href="#rl"/></g></g><g transform="translate(55 160) rotate(-15) scale(1.2)"><g class="it" style="--d:1.36s"><use href="#rl"/></g></g><g transform="translate(150 145) rotate(20) scale(0.85)"><g class="it" style="--d:1.44s"><use href="#rd"/></g></g><g transform="translate(80 75) rotate(0) scale(1.7)"><g class="it" style="--d:1.52s"><use href="#rd"/></g></g></g></svg></div><div class="k4 k"><svg viewBox="0 0 320 320" class="spr" aria-hidden="true"><g filter="url(#wc)"><g transform="translate(190 70) rotate(70) scale(1.3)"><g class="it lv" style="--d:0.00s"><use href="#lf"/></g></g><g transform="translate(230 40) rotate(85) scale(1.1)"><g class="it lv" style="--d:0.08s"><use href="#lf"/></g></g><g transform="translate(75 200) rotate(175) scale(1.3)"><g class="it lv" style="--d:0.16s"><use href="#lf"/></g></g><g transform="translate(40 235) rotate(195) scale(1.1)"><g class="it lv" style="--d:0.24s"><use href="#lf"/></g></g><g transform="translate(150 120) rotate(130) scale(1.0)"><g class="it lv" style="--d:0.32s"><use href="#lb"/></g></g><g transform="translate(120 150) rotate(150) scale(0.9)"><g class="it lv" style="--d:0.40s"><use href="#lb"/></g></g><g transform="translate(250 95) rotate(105) scale(1.3)"><g class="it lv" style="--d:0.48s"><use href="#sp"/></g></g><g transform="translate(95 250) rotate(165) scale(1.3)"><g class="it lv" style="--d:0.56s"><use href="#sp"/></g></g><g transform="translate(160 150) rotate(140) scale(1.0)"><g class="it lv" style="--d:0.64s"><use href="#lf"/></g></g><g transform="translate(265 25) rotate(75) scale(0.9)"><g class="it lv" style="--d:0.72s"><use href="#lf"/></g></g><g transform="translate(25 265) rotate(200) scale(0.9)"><g class="it lv" style="--d:0.80s"><use href="#lf"/></g></g><g transform="translate(200 130) rotate(125) scale(1.2)"><g class="it lv" style="--d:0.88s"><use href="#bs"/></g></g><g transform="translate(130 205) rotate(150) scale(1.2)"><g class="it lv" style="--d:0.96s"><use href="#bs"/></g></g><g transform="translate(215 95) rotate(110) scale(1.0)"><g class="it lv" style="--d:1.04s"><use href="#bd"/></g></g><g transform="translate(100 205) rotate(165) scale(1.0)"><g class="it lv" style="--d:1.12s"><use href="#bd"/></g></g><g transform="translate(255 60) rotate(95) scale(0.8)"><g class="it lv" style="--d:1.20s"><use href="#bd"/></g></g><g transform="translate(165 55) rotate(10) scale(1.25)"><g class="it" style="--d:1.28s"><use href="#rl"/></g></g><g transform="translate(55 160) rotate(-15) scale(1.2)"><g class="it" style="--d:1.36s"><use href="#rl"/></g></g><g transform="translate(150 145) rotate(20) scale(0.85)"><g class="it" style="--d:1.44s"><use href="#rd"/></g></g><g transform="translate(80 75) rotate(0) scale(1.7)"><g class="it" style="--d:1.52s"><use href="#rd"/></g></g></g></svg></div><div class="k2 k"><svg viewBox="0 0 320 320" class="spr" aria-hidden="true"><g filter="url(#wc)"><g transform="translate(190 70) rotate(70) scale(1.3)"><g class="it lv" style="--d:0.00s"><use href="#lf"/></g></g><g transform="translate(230 40) rotate(85) scale(1.1)"><g class="it lv" style="--d:0.08s"><use href="#lf"/></g></g><g transform="translate(75 200) rotate(175) scale(1.3)"><g class="it lv" style="--d:0.16s"><use href="#lf"/></g></g><g transform="translate(40 235) rotate(195) scale(1.1)"><g class="it lv" style="--d:0.24s"><use href="#lf"/></g></g><g transform="translate(150 120) rotate(130) scale(1.0)"><g class="it lv" style="--d:0.32s"><use href="#lb"/></g></g><g transform="translate(120 150) rotate(150) scale(0.9)"><g class="it lv" style="--d:0.40s"><use href="#lb"/></g></g><g transform="translate(250 95) rotate(105) scale(1.3)"><g class="it lv" style="--d:0.48s"><use href="#sp"/></g></g><g transform="translate(95 250) rotate(165) scale(1.3)"><g class="it lv" style="--d:0.56s"><use href="#sp"/></g></g><g transform="translate(160 150) rotate(140) scale(1.0)"><g class="it lv" style="--d:0.64s"><use href="#lf"/></g></g><g transform="translate(265 25) rotate(75) scale(0.9)"><g class="it lv" style="--d:0.72s"><use href="#lf"/></g></g><g transform="translate(25 265) rotate(200) scale(0.9)"><g class="it lv" style="--d:0.80s"><use href="#lf"/></g></g><g transform="translate(200 130) rotate(125) scale(1.2)"><g class="it lv" style="--d:0.88s"><use href="#bs"/></g></g><g transform="translate(130 205) rotate(150) scale(1.2)"><g class="it lv" style="--d:0.96s"><use href="#bs"/></g></g><g transform="translate(215 95) rotate(110) scale(1.0)"><g class="it lv" style="--d:1.04s"><use href="#bd"/></g></g><g transform="translate(100 205) rotate(165) scale(1.0)"><g class="it lv" style="--d:1.12s"><use href="#bd"/></g></g><g transform="translate(255 60) rotate(95) scale(0.8)"><g class="it lv" style="--d:1.20s"><use href="#bd"/></g></g><g transform="translate(165 55) rotate(10) scale(1.25)"><g class="it" style="--d:1.28s"><use href="#rl"/></g></g><g transform="translate(55 160) rotate(-15) scale(1.2)"><g class="it" style="--d:1.36s"><use href="#rl"/></g></g><g transform="translate(150 145) rotate(20) scale(0.85)"><g class="it" style="--d:1.44s"><use href="#rd"/></g></g><g transform="translate(80 75) rotate(0) scale(1.7)"><g class="it" style="--d:1.52s"><use href="#rd"/></g></g></g></svg></div>
+      <div class="panel2">
+        <div class="k caps" style="--d:2.8s">With the blessings of Allah<br>and the love of their families</div>
+        <h1 class="names" style="--d:3.1s"><span>Dr. Tahmeed Mehda Ferdous</span><i>and</i><span>Dr. Fabiha Mobashara</span></h1>
+        <div class="it2" style="--d:3.5s">invite you to celebrate their Walima</div>
+        <div class="rule" style="--d:3.6s"></div>
+        <div class="b" style="--d:3.8s"><small>Friday</small>January 15, 2027</div>
+        <div class="it2" style="--d:4.0s">at half past six in the evening</div>
+        <div class="v" style="--d:4.2s">Shimanto Convention Center<br>Shimanto Square, Road 2, Dhanmondi</div>
+      </div>
+    </article>
+    <a class="cue" href="#families">Scroll</a>
+  </div>
+</section>
+
+<!-- SHARED SECTION STYLES -->
+<style>
+.band{padding:64px 16px;display:grid;justify-items:center;gap:26px;text-align:center}
+.band h2{font-family:var(--head);font-style:italic;font-weight:500;color:var(--rose);font-size:clamp(32px,6.6vw,48px);line-height:1.15}
+.band h2::after{content:"";display:block;width:110px;height:12px;margin:14px auto 0;background:radial-gradient(circle,var(--pale) 0 2.5px,transparent 3px) center/12px 12px no-repeat,linear-gradient(90deg,transparent,var(--pale) 30%,transparent 46%,transparent 54%,var(--pale) 70%,transparent) center/100% 1px no-repeat}
+.band>p{margin:-12px 0 0;color:var(--soft);font-size:19px;font-style:italic;max-width:34ch}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.panel{position:relative;background:linear-gradient(180deg,var(--navy2),var(--navy));box-shadow:0 30px 60px -30px #2b3d5866;color:var(--ink)}
+.panel::before{content:"";position:absolute;inset:8px;border:1px solid var(--line);pointer-events:none}
+</style>
+
+<!-- FAMILIES -->
+<style>
+.parents{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;width:min(100%,740px)}
+.pc{background:linear-gradient(180deg,#fbfcfd,#eef1f4);padding:32px 22px 28px;display:grid;gap:6px;justify-items:center;overflow:hidden}
+.pc small{font-size:12px;color:var(--pale)}
+.pc b{font:600 22px/1.3 var(--serif)}
+.pc i{font:italic 500 22px/1 var(--head);color:var(--pale)}
+.pc .addr{margin:8px 0 0;padding-top:12px;border-top:1px solid var(--line);font-style:italic;font-size:18px;color:var(--soft);line-height:1.4}
+.pc.rv:nth-child(2){transition-delay:.15s}
+</style>
+<section class="band" id="families">
+  <h2 class="rv">With love from our families</h2>
+  <div class="parents">
+    <div class="pc panel rv"><small class="caps">Parents of the groom</small><b>Dr. Murshed Ali</b><i>&amp;</i><b>Dr. Jaharatul Ferdous</b><p class="addr">Sadar, Rangpur</p></div>
+    <div class="pc panel rv"><small class="caps">Parents of the bride</small><b>Md Mahbub Hasan</b><i>&amp;</i><b>Suraiya Akter</b><p class="addr">House #46, Road #4/A,<br>Dhanmondi, Dhaka</p></div>
+  </div>
+</section>
+
+<!-- VERSE -->
+<style>
+.verse{padding-top:30px;padding-bottom:20px}
+.vq{max-width:36ch;margin:0;color:var(--ink);font-style:italic;font-size:clamp(21px,4.8vw,27px);line-height:1.5}
+.vq::before,.vq::after{content:"";display:block;width:60px;height:1px;margin:0 auto 18px;background:linear-gradient(90deg,transparent,var(--pale),transparent)}
+.vq::after{margin:18px auto 0}
+.vc{color:var(--pale);font-size:12px;margin-top:-8px}
+</style>
+<section class="band verse">
+  <blockquote class="vq rv">“And among His signs is that He created for you spouses, that you may find tranquillity in them, and He placed between you love and mercy.”</blockquote>
+  <div class="vc caps rv">Surah Ar-Rum · 30:21</div>
+</section>
+
+<!-- COUNTDOWN -->
+<style>
+html:not(.js) #count{display:none}
+.clock{display:flex;justify-content:center;gap:clamp(8px,3vw,22px)}
+.pill{width:clamp(62px,calc((100vw - 64px)/4),104px);aspect-ratio:.62;border-radius:999px;background:linear-gradient(180deg,var(--navy2),var(--navy));border:1px solid var(--pale);box-shadow:0 18px 40px -18px #2b3d5855,inset 0 0 0 5px var(--navy),inset 0 0 0 6px #9aa9bb88;display:grid;place-content:center;gap:4px}
+.pill b{font:italic 500 clamp(28px,7vw,42px)/1 var(--head);color:var(--rose);font-variant-numeric:tabular-nums}
+.pill span{font-size:clamp(9px,2.5vw,11px);letter-spacing:.08em;color:var(--pale)}
+</style>
+<section class="band" id="count">
+  <h2 class="rv">Counting the days</h2>
+  <p class="rv">until a blessed new beginning, surrounded by everyone we love</p>
+  <div class="clock rv">
+    <div class="pill"><b id="cd-d">0</b><span class="caps">days</span></div>
+    <div class="pill"><b id="cd-h">0</b><span class="caps">hours</span></div>
+    <div class="pill"><b id="cd-m">0</b><span class="caps">minutes</span></div>
+    <div class="pill"><b id="cd-s">0</b><span class="caps">seconds</span></div>
+  </div>
+</section>
+
+<!-- VENUE -->
+<style>
+.venue{width:min(100%,760px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);overflow:hidden;text-align:left}
+.vart{position:relative;min-height:240px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(80% 80% at 50% 40%,#f7f8fa,#e3e8ed)}
+.vart svg.hall{width:62%;position:relative;z-index:1}
+.vart .cor{position:absolute;width:58%;left:-12%;top:-12%}
+.vinfo{padding:34px 28px;display:grid;gap:10px;align-content:center}
+.vinfo h3{font:italic 500 clamp(28px,6vw,36px)/1.15 var(--head);color:var(--rose)}
+.vinfo p{margin:0;color:var(--soft);font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:999px;border:1px solid var(--rose);color:var(--rose);text-decoration:none;font:600 16px var(--serif);letter-spacing:.06em;transition:background .3s,transform .3s}
+.btn:hover{background:#fff;transform:translateY(-2px)}
+.btn.solid{background:var(--rose);color:#fff;border-color:var(--rose)}
+.btn.solid:hover{background:#1f3050}
+.btn:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+@media(max-width:620px){.venue{grid-template-columns:1fr}.band{padding:52px 14px}}
+</style>
+<section class="band">
+  <h2 class="rv">Where to find us</h2>
+  <div class="venue panel rv">
+    <div class="vart">
+      <div class="cor"><svg viewBox="0 0 320 320" class="spr" aria-hidden="true"><g filter="url(#wc)"><g transform="translate(190 70) rotate(70) scale(1.3)"><g class="it lv" style="--d:0.00s"><use href="#lf"/></g></g><g transform="translate(230 40) rotate(85) scale(1.1)"><g class="it lv" style="--d:0.08s"><use href="#lf"/></g></g><g transform="translate(75 200) rotate(175) scale(1.3)"><g class="it lv" style="--d:0.16s"><use href="#lf"/></g></g><g transform="translate(40 235) rotate(195) scale(1.1)"><g class="it lv" style="--d:0.24s"><use href="#lf"/></g></g><g transform="translate(150 120) rotate(130) scale(1.0)"><g class="it lv" style="--d:0.32s"><use href="#lb"/></g></g><g transform="translate(120 150) rotate(150) scale(0.9)"><g class="it lv" style="--d:0.40s"><use href="#lb"/></g></g><g transform="translate(250 95) rotate(105) scale(1.3)"><g class="it lv" style="--d:0.48s"><use href="#sp"/></g></g><g transform="translate(95 250) rotate(165) scale(1.3)"><g class="it lv" style="--d:0.56s"><use href="#sp"/></g></g><g transform="translate(160 150) rotate(140) scale(1.0)"><g class="it lv" style="--d:0.64s"><use href="#lf"/></g></g><g transform="translate(265 25) rotate(75) scale(0.9)"><g class="it lv" style="--d:0.72s"><use href="#lf"/></g></g><g transform="translate(25 265) rotate(200) scale(0.9)"><g class="it lv" style="--d:0.80s"><use href="#lf"/></g></g><g transform="translate(200 130) rotate(125) scale(1.2)"><g class="it lv" style="--d:0.88s"><use href="#bs"/></g></g><g transform="translate(130 205) rotate(150) scale(1.2)"><g class="it lv" style="--d:0.96s"><use href="#bs"/></g></g><g transform="translate(215 95) rotate(110) scale(1.0)"><g class="it lv" style="--d:1.04s"><use href="#bd"/></g></g><g transform="translate(100 205) rotate(165) scale(1.0)"><g class="it lv" style="--d:1.12s"><use href="#bd"/></g></g><g transform="translate(255 60) rotate(95) scale(0.8)"><g class="it lv" style="--d:1.20s"><use href="#bd"/></g></g><g transform="translate(165 55) rotate(10) scale(1.25)"><g class="it" style="--d:1.28s"><use href="#rl"/></g></g><g transform="translate(55 160) rotate(-15) scale(1.2)"><g class="it" style="--d:1.36s"><use href="#rl"/></g></g><g transform="translate(150 145) rotate(20) scale(0.85)"><g class="it" style="--d:1.44s"><use href="#rd"/></g></g><g transform="translate(80 75) rotate(0) scale(1.7)"><g class="it" style="--d:1.52s"><use href="#rd"/></g></g></g></svg></div>
+      <svg class="hall" viewBox="0 0 200 150" aria-hidden="true">
+        <g fill="none" stroke="#5d6e85" stroke-width="1.8">
+          <path d="M20 140H180M30 140V70M170 140V70M24 70H176L100 22Z"/>
+          <path d="M80 140V98A20 20 0 0 1 120 98V140"/>
+          <path d="M45 128V92A9 9 0 0 1 63 92V128M137 128V92A9 9 0 0 1 155 92V128"/>
+          <circle cx="100" cy="52" r="7"/>
+        </g>
+      </svg>
+    </div>
+    <div class="vinfo">
+      <h3>Shimanto Convention Center</h3>
+      <p>4th floor, Shimanto Square<br>Road 2, Dhanmondi, Dhaka</p>
+      <p>Friday, 15 January 2027 · 6:30 pm</p>
+      <div class="btns">
+        <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Shimanto%20Convention%20Center&amp;query_place_id=ChIJ55QSZMq4VTcRjM6iXuUqLxY">Open in Google Maps</a>
+        <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Walima%20of%20Dr.%20Tahmeed%20%26%20Dr.%20Fabiha&amp;dates=20270115T123000Z/20270115T163000Z&amp;location=Shimanto%20Convention%20Center%2C%20Shimanto%20Square%2C%20Road%202%2C%20Dhanmondi%2C%20Dhaka">Add to calendar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<style>
+footer{padding:50px 16px 80px;display:grid;justify-items:center;gap:10px;text-align:center}
+.dua{max-width:34ch;margin-bottom:30px;display:grid;gap:8px}
+.dua .dt{margin:0;font-style:italic;font-size:clamp(21px,4.8vw,27px);line-height:1.45;color:var(--ink)}
+.dua .dm{margin:0;font-size:18px;font-style:italic;color:var(--soft)}
+.gift{margin:0 0 30px;font-style:italic;font-size:20px;color:var(--soft);max-width:30ch}
+.fm{width:124px;height:200px;border-radius:999px;border:1px solid var(--pale);box-shadow:inset 0 0 0 5px #e9edf1,inset 0 0 0 6px #9aa9bb88;background:#f4f6f8cc;overflow:hidden}
+.fm svg{display:block;width:100%;height:100%}
+.fm text{font-family:var(--head);font-style:italic;font-weight:600;fill:var(--rose)}
+.fm text:nth-child(2){font-weight:500;fill:var(--pale)}
+</style>
+<footer>
+  <div class="dua rv"><p class="dt">Barakallahu lakuma wa baraka alaikuma wa jama'a bainakuma fi khair</p><p class="dm">May Allah bless you both, shower His blessings upon you, and unite you in goodness.</p></div>
+  <p class="rv gift">Your prayers and presence are the greatest blessings we could ask for.<br>Kindly, no gifts please.</p>
+  <div class="fm rv"><svg id="fmono" viewBox="0 0 124 200" role="img" aria-label="T and F"><text data-s="46" x="62" y="72" text-anchor="middle" font-size="46">T</text><text data-s="26" x="62" y="108" text-anchor="middle" font-size="26">&amp;</text><text data-s="46" x="62" y="160" text-anchor="middle" font-size="46">F</text></svg></div>
+</footer>
+
+<script>
+{
+const WEDDING = new Date('2027-01-15T18:30:00+06:00');
+document.body.classList.add('locked');
+const bloomNow = el => requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('bloom')));
+document.querySelectorAll('#intro .k1, #intro .k2').forEach(bloomNow);
+
+/* open */
+const intro = document.getElementById('intro'), opener = document.getElementById('opener');
+const open = () => {
+  if (intro.classList.contains('gone')) return;
+  intro.classList.add('gone');
+  document.body.classList.remove('locked');
+  document.body.classList.add('go');
+  document.querySelectorAll('#c2 .k').forEach(bloomNow);
+  startFx();
+};
+opener.addEventListener('change', open);
+document.getElementById('open').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); opener.click(); } });
+document.getElementById('c1').addEventListener('click', () => { if (!opener.checked) opener.click(); });
+
+/* card tilt on desktop */
+const c2 = document.getElementById('c2');
+if (matchMedia('(pointer:fine)').matches && !matchMedia('(prefers-reduced-motion:reduce)').matches) {
+  addEventListener('pointermove', e => {
+    if (!document.body.classList.contains('go')) return;
+    const r = c2.getBoundingClientRect();
+    const x = (e.clientX - r.left - r.width/2) / innerWidth, y = (e.clientY - r.top - r.height/2) / innerHeight;
+    c2.style.transform = `rotateY(${x*8}deg) rotateX(${-y*8}deg)`;
+  });
+}
+
+/* scroll reveal */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('.cor').forEach(bloomNow);
+  io.unobserve(e.target);
+}), {threshold:.2});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+/* countdown */
+const pad = n => String(n).padStart(2,'0');
+const tick = () => {
+  let ms = Math.max(0, WEDDING - Date.now());
+  const d = Math.floor(ms/864e5); ms -= d*864e5;
+  const h = Math.floor(ms/36e5); ms -= h*36e5;
+  const m = Math.floor(ms/6e4); const s = Math.floor((ms - m*6e4)/1e3);
+  document.getElementById('cd-d').textContent = d;
+  document.getElementById('cd-h').textContent = pad(h);
+  document.getElementById('cd-m').textContent = pad(m);
+  document.getElementById('cd-s').textContent = pad(s);
+};
+tick(); setInterval(tick, 1000);
+
+/* footer monogram: centre each letter by its actual ink */
+const fitMono = () => {
+  const svg = document.getElementById('fmono');
+  const ts = [...svg.querySelectorAll('text')], c = document.createElement('canvas').getContext('2d'), gap = 12;
+  const m = ts.map(t => { const z = +t.dataset.s; c.font = (t.textContent === '&' ? 'italic 500 ' : 'italic 600 ') + z + 'px "Playfair Display"'; const k = c.measureText(t.textContent);
+    return {z, L:k.actualBoundingBoxLeft, R:k.actualBoundingBoxRight, A:k.actualBoundingBoxAscent, D:k.actualBoundingBoxDescent}; });
+  const total = m.reduce((a,b) => a + b.A + b.D, 0) + gap*(m.length-1);
+  let y = (200 - total)/2;
+  ts.forEach((t,i) => { const g = m[i]; t.setAttribute('font-size', g.z); t.removeAttribute('text-anchor');
+    t.setAttribute('x', (62 - (g.R - g.L)/2).toFixed(2)); t.setAttribute('y', (y + g.A).toFixed(2)); y += g.A + g.D + gap; });
+};
+Promise.all([document.fonts.load('italic 600 46px "Playfair Display"'), document.fonts.load('italic 500 26px "Playfair Display"')]).then(fitMono, fitMono);
+
+/* falling daisy petals + soft sparkle */
+const cv = document.getElementById('fx'), cx = cv.getContext('2d');
+const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W, H, parts = [], running = false;
+const size = () => { const r = devicePixelRatio || 1; W = innerWidth; H = innerHeight; cv.width = W*r; cv.height = H*r; cx.setTransform(r,0,0,r,0,0); };
+size(); addEventListener('resize', size);
+const petal = y => ({k:'p', x:Math.random()*W, y:(y === undefined ? -20 : y), s:5+Math.random()*7, r:Math.random()*6.28, vr:(Math.random()-.5)*.03,
+  vy:.3+Math.random()*.55, ph:Math.random()*6.28, a:.35+Math.random()*.45});
+const dust = () => ({k:'d', x:Math.random()*W, y:Math.random()*H, s:.8+Math.random()*1.6, ph:Math.random()*6.28, sp:.01+Math.random()*.02});
+const drawPetal = p => {
+  cx.save(); cx.translate(p.x, p.y); cx.rotate(p.r); cx.globalAlpha = p.a;
+  const g = cx.createLinearGradient(0, p.s*1.6, 0, -p.s*1.6);
+  g.addColorStop(0, p.a > .6 ? '#2f4568' : '#93a4b8'); g.addColorStop(1, '#eef2f6');
+  cx.fillStyle = g; cx.beginPath();
+  cx.moveTo(0, p.s); cx.bezierCurveTo(-p.s*1.1, p.s*.4, -p.s, -p.s, 0, -p.s*.8); cx.bezierCurveTo(p.s, -p.s, p.s*1.1, p.s*.4, 0, p.s);
+  cx.fill(); cx.restore();
+};
+const frame = () => {
+  cx.clearRect(0, 0, W, H);
+  for (const p of parts) {
+    if (p.k === 'p') {
+      p.ph += .015; p.y += p.vy; p.x += Math.sin(p.ph)*.6; p.r += p.vr;
+      if (p.y > H + 30) Object.assign(p, petal());
+      drawPetal(p);
+    } else {
+      p.ph += p.sp; const a = (Math.sin(p.ph)+1)/2;
+      cx.globalAlpha = a*.9; cx.fillStyle = '#ffffff';
+      cx.beginPath(); cx.arc(p.x, p.y, p.s*a, 0, 6.28); cx.fill(); cx.globalAlpha = 1;
+    }
+  }
+  if (running) requestAnimationFrame(frame);
+};
+function startFx() {
+  if (still || running) return;
+  parts = [...Array(W < 600 ? 16 : 26)].map(() => petal(-Math.random()*H)).concat([...Array(W < 600 ? 20 : 36)].map(dust));
+  running = true; setTimeout(frame, 1400);
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden) running = false; else if (parts.length && !still && !running) { running = true; frame(); } });
+}
+</script>
+</body>
+</html>
